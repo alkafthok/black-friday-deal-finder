@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sembel Deals — Black Friday &amp; Cyber Monday deal finder</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <h1>Sembel <span class="deals-word">Deals</span></h1>
+    </div>
+    <p class="tagline">Black Friday &amp; Cyber Monday deals, checked by hand on 28 November 2026. Every price was read at the store named, or in a deals source that names the store.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <section class="controls" aria-label="Find a deal">
+    <div class="search-row">
+      <input type="search" id="q" placeholder="Search a product, brand or store&hellip;" aria-label="Search deals" autocomplete="off">
+      <select id="store" aria-label="Filter by store"></select>
+      <select id="discount" aria-label="Filter by discount">
+        <option value="0">Any discount</option>
+        <option value="30">30% off or more</option>
+        <option value="50">50% off or more</option>
+        <option value="60">60% off or more</option>
+      </select>
+      <select id="sort" aria-label="Sort deals">
+        <option value="score">Best deal score first</option>
+        <option value="discount">Biggest discount first</option>
+        <option value="saving">Biggest saving ($) first</option>
+        <option value="price-asc">Lowest price first</option>
+        <option value="price-desc">Highest price first</option>
+      </select>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+    <p class="count-line" id="count"></p>
+  </section>
+
+  <main id="app"></main>
+</div>
+
+<footer class="page-foot">
+  <p><strong>How these prices were checked.</strong> Each deal was read on 28 Nov 2026 (12:00 WIB) at the store named, or in a deals source that names the store; the source is shown on every deal. The discount is worked out from the sale price and the store&rsquo;s own usual price. Prices can change or sell out &mdash; always confirm the price at the store before you buy.</p>
+  <p>Sembel Deals is an independent deal finder. It is not affiliated with Amazon, Best Buy, Walmart, Target, Dell or Samsung, and it earns nothing from the links.</p>
+</footer>
+</body>
+</html>
